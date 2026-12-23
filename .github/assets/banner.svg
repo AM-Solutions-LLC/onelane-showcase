@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="OneLane. Pick the apps that get the internet. Everything else waits.">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05060d"/><stop offset="1" stop-color="#000"/></linearGradient>
+ <radialGradient id="glow" cx="0.82" cy="0.35" r="0.65"><stop offset="0" stop-color="#3747DF" stop-opacity="0.5"/><stop offset="0.5" stop-color="#1C298D" stop-opacity="0.16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8B95F2"/><stop offset="1" stop-color="#3747DF"/></linearGradient>
+ <linearGradient id="track" x1="0" x2="1"><stop offset="0" stop-color="#E5245B"/><stop offset=".33" stop-color="#2E6BE6"/><stop offset=".66" stop-color="#1FB57A"/><stop offset="1" stop-color="#9B6BE0"/></linearGradient>
+ <radialGradient id="aglow"><stop offset="0" stop-color="#9B6BE0" stop-opacity=".55"/><stop offset="1" stop-color="#9B6BE0" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+ <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+ <style>
+  .fade{opacity:0;animation:in .9s ease-out forwards}
+  .d1{animation-delay:.1s} .d2{animation-delay:.35s} .d3{animation-delay:.6s} .d4{animation-delay:.85s} .d5{animation-delay:1.1s}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .pulse{animation:p 2.4s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.35}}
+  .sweep{animation:sw 3s ease-in-out infinite alternate} @keyframes sw{from{transform:translateY(0)}to{transform:translateY(110px)}}
+  .needle{animation:nd 3.2s ease-in-out infinite alternate} @keyframes nd{from{transform:rotate(-70deg)}to{transform:rotate(10deg)}}
+  @media (prefers-reduced-motion: reduce){.fade{animation:none;opacity:1} .pulse,.sweep,.needle{animation:none}}
+ </style>
+</defs>
+<g clip-path="url(#r)">
+ <rect width="1200" height="300" fill="url(#bg)"/>
+ <rect width="1200" height="300" fill="url(#grid)"/>
+ <rect width="1200" height="300" fill="url(#glow)"/>
+ <rect x="64" y="64" width="6" height="172" rx="3" fill="url(#bar)"/>
+ <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <text class="fade d1" x="96" y="92" fill="#8B95F2" font-size="17" font-weight="700" letter-spacing="3">AM SOLUTIONS · MAC APP</text>
+  <text class="fade d2" x="93" y="154" fill="#FFFFFF" font-size="54" font-weight="700" letter-spacing="-1.2">OneLane</text>
+  <text class="fade d3" x="96" y="196" fill="#EDEBF5" font-size="21">Pick the apps that get the internet. Everything else waits.</text>
+  <text class="fade d4" x="96" y="232" fill="#9B95AD" font-size="18">Swift · SwiftUI · Network Extension · macOS 15 or later</text>
+ </g>
+ <g class="fade d3">
+  <defs>
+   <radialGradient id="dawn" cx="988" cy="122" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFE7A3" stop-opacity=".95"/><stop offset=".35" stop-color="#F5B455" stop-opacity=".45"/><stop offset="1" stop-color="#8B95F2" stop-opacity="0"/></radialGradient>
+   <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7F86D9"/><stop offset="1" stop-color="#3E48DA"/></linearGradient>
+   <clipPath id="scene"><rect x="852" y="24" width="272" height="176" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#scene)">
+   <rect x="852" y="24" width="272" height="176" fill="#0B0E2A"/>
+   <circle cx="900" cy="44" r="1.2" fill="#fff" fill-opacity="0.7"/><circle cx="942" cy="70" r="1" fill="#fff" fill-opacity="0.5"/><circle cx="1018" cy="52" r="1.4" fill="#fff" fill-opacity="0.8"/><circle cx="1066" cy="84" r="1" fill="#fff" fill-opacity="0.5"/><circle cx="1098" cy="40" r="1.1" fill="#fff" fill-opacity="0.6"/><circle cx="872" cy="96" r="1" fill="#fff" fill-opacity="0.4"/><circle cx="1040" cy="30" r="0.9" fill="#fff" fill-opacity="0.5"/>
+   <circle class="pulse" cx="988" cy="122" r="120" fill="url(#dawn)"/>
+   <rect x="852" y="122" width="272" height="78" fill="url(#ground)" opacity=".55"/>
+   <path d="M984 122L992 122L1068 200L908 200Z" fill="#14172E"/>
+   <path d="M986.6 124L978.8 200M989.4 124L997.2 200" stroke="#F7E15A" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="852.5" y="24.5" width="271" height="175" rx="18" fill="none" stroke="#8B95F2" stroke-opacity=".5"/>
+ </g>
+ <g class="fade d5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect x="864" y="214" width="248" height="38" rx="19" fill="#3E48DA" fill-opacity="0.16" stroke="#3E48DA" stroke-opacity="0.7"/>
+  <circle class="pulse" cx="886" cy="233" r="5" fill="#2ea043"/>
+  <text x="901" y="239" fill="#EDEBF5" font-size="16" font-weight="700">Coming soon to the Mac</text>
+ </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+</svg>
